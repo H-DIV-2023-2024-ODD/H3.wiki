@@ -1,6 +1,6 @@
 ## Establishing functions 
-table no 1. list of all functions 
-|sno|function|
+Table no 1. list of all functions 
+|Sno|Function|
 |----|---|
-|1|cleaning functions|
-|2.|alaram systems|
+|1|Cleaning functions|
+|2.|Alarm systems|
