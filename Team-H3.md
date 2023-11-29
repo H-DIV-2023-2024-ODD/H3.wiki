@@ -1,4 +1,4 @@
-# Team-H3
+
 ###  Team mentor-Prof. Niranjan Pattar
 ### Project Name-Wall Painting Machine
 |Sl.no|Name|Roll.no|Image|
